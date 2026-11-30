@@ -1,0 +1,22 @@
+RETAIL SALES DATA ANALYSIS REPORT
+=============================================
+
+1. PROJECT OVERVIEW
+This project analyses retail sales data to understand sales performance and customer purchasing patterns.
+
+2. DATASET INFORMATION
+Total Records: 120000
+Total Columns: 17
+
+3. KEY FINDINGS
+Total Revenue: 45357054.45
+Average Sales: 377.98
+Best Performing Category: Beauty
+Most Frequent Customer Gender: Female
+Customer age data is unavailable.
+
+4. CONCLUSION
+The analysis provides useful insights into retail sales performance, customer behaviour and product categories. The visualizations help identify patterns and support better business decisions.
+
+5. TOOLS USED
+Python, Pandas, Matplotlib and Seaborn
